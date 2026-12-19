@@ -2,7 +2,7 @@
 
 Software engineer in London. I build AI integrations, document automation and web apps.
 
-I've spent 25 years shipping for J.P. Morgan, Meta, CMC Markets and Hearst. Most recently I led the build of Scissero's MCP server, which connects Claude to 90+ legal-AI tools. Alongside that, from November 2025 to July 2026, I freelanced for Meta on evenings and weekends as the sole developer on their Audience Network website.
+I've spent 25 years shipping for J.P. Morgan, Meta, CMC Markets and Hearst. Most recently I led the build of Scissero's MCP server, which connects Claude to 90+ legal-AI tools. Alongside my work at Scissero, from November 2025 to July 2026, I freelanced for Meta on evenings and weekends as the sole developer on their Audience Network website.
 
 **Core stack:** TypeScript · React · Next.js · Node.js · React Native
 
